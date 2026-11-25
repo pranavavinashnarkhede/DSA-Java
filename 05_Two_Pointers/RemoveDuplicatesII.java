@@ -26,49 +26,28 @@ class RemoveDuplicatesII
         }
     }
 }
+
 /*
-Two Pointers — Problem 15: Remove Duplicates II
+--------------------------------------------------------------------
+Problem Name : Remove Duplicates II
 
-You are given a sorted array. Remove extra duplicates in-place so that each element appears at most twice.
+Problem:
+Given a sorted array, remove duplicates in-place so that each
+element appears at most twice.
 
-Example 1
-Input:
-arr = {1, 1, 1, 2, 2, 3}
+Approach:
+Use two pointers: scan and write.
 
-Output:
-{1, 1, 2, 2, 3}
+- scan traverses the original array.
+- write represents the position where the next valid element
+  should be placed.
+- Allow the first two occurrences of every value.
+- For subsequent occurrences, compare the current element with
+  arr[write - 2].
+- If they are different, the current element can be included.
 
-Valid element count = 5
-
-The third 1 is removed because 1 is already present twice.
-
-Example 2
-Input:
-arr = {0, 0, 1, 1, 1, 1, 2, 3, 3}
-
-Output:
-{0, 0, 1, 1, 2, 3, 3}
-
-Valid element count = 7
-Example 3
-Input:
-arr = {1, 1, 2, 2, 3, 3}
-
-Output:
-{1, 1, 2, 2, 3, 3}
-
-Valid element count = 6
-Rules
-Array is already sorted.
-Modify the same array.
-Do not create another array.
-Do not use Arrays.sort().
-Each value can appear maximum 2 times.
-Print only the valid portion of the array.
-Return/maintain the count of valid elements.
-🎯 Target Complexity
-Time:  O(n)
-Space: O(1)
-
-
+Complexity:
+Time  : O(n)
+Space : O(1)
+--------------------------------------------------------------------
 */

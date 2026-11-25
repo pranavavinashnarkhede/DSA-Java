@@ -48,39 +48,23 @@ class MergeTwoSortedArraysX
 }
 
 /*
-Two Pointers — Problem 13: Merge Two Sorted Arrays
+--------------------------------------------------------------------
+Problem Name : Merge Two Sorted Arrays
 
-Given two sorted arrays, merge them into one sorted array.
+Problem:
+Given two sorted arrays, merge them into one sorted array while
+preserving the order of elements and duplicate values.
 
-Example 1
-arr1 = {1, 3, 5, 7}
-arr2 = {2, 4, 6, 8}
+Approach:
+Use two pointers, one for each array.
 
-Output:
+- Compare the elements pointed to by both pointers.
+- Add the smaller element to the result array and move that pointer.
+- After one array is exhausted, copy the remaining elements from
+  the other array.
 
-{1, 2, 3, 4, 5, 6, 7, 8}
-Example 2
-arr1 = {1, 4, 8, 10}
-arr2 = {2, 3, 9}
-
-Output:
-
-{1, 2, 3, 4, 8, 9, 10}
-Example 3
-arr1 = {1, 2, 2, 5}
-arr2 = {2, 3, 5, 6}
-
-Output:
-
-{1, 2, 2, 2, 3, 5, 5, 6}
-Rules
-Both arrays are already sorted.
-Create one result array.
-Do not use Arrays.sort().
-Keep duplicates.
-Do not modify the original arrays.
-Print the merged array.
-🎯 Target Complexity
-Time:  O(n + m)
-
+Complexity:
+Time  : O(n + m)
+Space : O(n + m)
+--------------------------------------------------------------------
 */
